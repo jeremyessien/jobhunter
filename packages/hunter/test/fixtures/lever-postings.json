@@ -1,0 +1,25 @@
+[
+  {
+    "id": "df8e5999-ea2e-4dc5-a201-9d0e2ba100c1",
+    "text": "Senior/Staff React Native Engineer",
+    "createdAt": 1786838400000,
+    "categories": { "location": "London - Hybrid", "team": "Engineering", "commitment": "Full-time" },
+    "workplaceType": "remote",
+    "descriptionPlain": "We are looking for a Senior React Native Engineer to build our consumer app.",
+    "lists": [
+      { "text": "What you will do", "content": "<li>Ship features in <b>React Native</b></li><li>Own the mobile release train</li>" },
+      { "text": "About you", "content": "<li>5+ years building mobile apps</li>" }
+    ],
+    "additionalPlain": "Benefits: equity package and home office budget.",
+    "hostedUrl": "https://jobs.lever.co/acme/df8e5999-ea2e-4dc5-a201-9d0e2ba100c1",
+    "salaryRange": { "min": 100000, "max": 250000, "currency": "USD" }
+  },
+  {
+    "id": "0a1b2c3d-4e5f-6789-abcd-ef0123456789",
+    "text": "Chief Control Officer",
+    "categories": { "location": "New York - Hybrid" },
+    "workplaceType": "hybrid",
+    "descriptionPlain": "Lead our controls organization.",
+    "hostedUrl": "https://jobs.lever.co/acme/0a1b2c3d-4e5f-6789-abcd-ef0123456789"
+  }
+]

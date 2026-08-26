@@ -5,6 +5,7 @@ import { remotiveAdapter } from './sources/remotive'
 import { arbeitnowAdapter } from './sources/arbeitnow'
 import { remoteokAdapter } from './sources/remoteok'
 import { jobicyAdapter } from './sources/jobicy'
+import { leverAdapter } from './sources/lever'
 import { parseResume, getProfile } from './profile'
 import { seedCompanies } from './seed'
 import { listQueue } from './queue'
@@ -27,7 +28,7 @@ switch (command) {
     const result = await hunt({
       db,
       config,
-      adapters: [greenhouseAdapter, remotiveAdapter, arbeitnowAdapter, remoteokAdapter, jobicyAdapter],
+      adapters: [greenhouseAdapter, leverAdapter, remotiveAdapter, arbeitnowAdapter, remoteokAdapter, jobicyAdapter],
       invoke: invokeClaude,
       fetchJson: makeThrottledFetch(),
       now: new Date().toISOString(),
